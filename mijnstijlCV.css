@@ -1,0 +1,70 @@
+
+.simon{
+	margin
+}
+
+#pic{
+	height: 500px;
+	width: auto;
+  	border-radius: 20px;
+}
+
+#home{
+	font-weight: bold;
+	color: #bcc4bc;
+}
+
+.row{
+	width: auto;
+}
+
+.person-card {
+  background-color: #494d49;
+  border-radius: 20px;
+  width: 600px;
+  padding: 10px;
+  margin-top: 150px;
+  color: #a5ada5	;
+}
+
+.container{
+	margin-top: 50px	;
+}
+
+.nav-link{
+	color: #a5ada5;
+}
+
+.table{
+	width: 600px;
+	height: 150px;
+}
+
+#tables{
+	margin-top: 100px;
+}
+
+.form{
+  padding: 15px;
+  width: 600px;
+  border: 0px;
+  border-radius: 5px;
+  background-color: #292e29;
+  color: #a5ada5;
+  margin-top: 100px;
+}
+
+#from{
+  width: 700px;
+  padding: 10px;
+  margin: 50px;
+}
+
+#exampleFormControlInput1{
+	border: 0px;
+}
+
+#exampleFormControlTextarea1{
+	border: 0px;
+}
+
